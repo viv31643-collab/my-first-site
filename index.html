@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>موقعي البسيط</title>
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: sans-serif;
+      text-align: center;
+      padding-top: 100px;
+    }
+    input {
+      width: 300px;
+      padding: 10px;
+      font-size: 16px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      background-color: #4285F4;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-left: 5px;
+    }
+    button:hover {
+      background-color: #3367D6;
+    }
+  </style>
+</head>
+<body>
+  <h1>موقع سلام 🔍</h1>
+  <input id="searchBox" type="text" placeholder="اكتب شي للبحث...">
+  <button onclick="search()">بحث</button>
+
+  <script>
+    function search() {
+      let query = document.getElementById('searchBox').value;
+      if (query.trim() !== '') {
+        window.open('https://www.google.com/search?q=' + encodeURIComponent(query), '_blank');
+      } else {
+        alert('اكتب شي بالبحث!');
+      }
+    }
+  </script>
+</body>
+</html>
